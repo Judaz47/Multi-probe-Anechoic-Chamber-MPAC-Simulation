@@ -1,4 +1,4 @@
-# MPACsim
+# Multi-probe-Anechoic-Chamber-MPAC-Simulation
 
 **多探头暗室（MPAC）OTA 信道仿真与探头选择研究工程**
 
